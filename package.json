@@ -1,0 +1,24 @@
+{
+  "name": "@keychord/chords-navigation",
+  "displayName": "Navigation",
+  "version": "0.0.1",
+  "description": "Go back, continue, dismiss dialogs and press numbered options in whichever app is focused, through Accessibility.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/KeyChord/chords-navigation"
+  },
+  "type": "module",
+  "scripts": {
+    "test": "bun test --isolate"
+  },
+  "dependencies": {
+    "@improvelabs/rex": "catalog:"
+  },
+  "devDependencies": {
+    "@keychord/chords-whatsapp": "workspace:*",
+    "@keychord/chordtest": "workspace:*",
+    "@keychord/config": "catalog:",
+    "@keychord/tsconfig": "catalog:",
+    "@types/bun": "latest"
+  }
+}
